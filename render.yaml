@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: eva-pp
+    runtime: python
+    buildCommand: bash build.sh
+    startCommand: gunicorn core.wsgi:application --bind 0.0.0.0:$PORT
